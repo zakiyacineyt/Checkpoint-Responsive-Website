@@ -1,0 +1,11 @@
+{
+  "name": "checkpoint-responsive-website",
+  "version": "1.0.0",
+  "description": "Bootstrap responsive checkpoint: restaurant & travel landing pages",
+  "scripts": {
+    "start": "lite-server"
+  },
+  "devDependencies": {
+    "lite-server": "^2.6.1"
+  }
+}

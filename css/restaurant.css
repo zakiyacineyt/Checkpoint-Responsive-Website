@@ -1,0 +1,24 @@
+/* Global styles */
+:root{
+  --accent:#d63384; /* a warm accent for the restaurant */
+}
+body{
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+/* Hero with background image */
+.hero{
+  background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('https://source.unsplash.com/1600x900/?gourmet,food');
+  background-size: cover;
+  background-position: center;
+  min-height: 60vh;
+}
+.card-img-top{height:200px; object-fit:cover}
+
+@media (max-width: 576px){
+  .card-img-top{height:160px}
+  .hero{min-height:40vh}
+}
+
+.btn-primary{background:var(--accent); border:0}
+.btn-outline-primary{border-color:var(--accent); color:var(--accent)}
+.btn-outline-primary:hover{background:var(--accent); color:#fff}

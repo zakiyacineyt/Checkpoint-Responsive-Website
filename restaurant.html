@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Le Délice - Restaurant</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="css/restaurant.css" rel="stylesheet">
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">Le Délice</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link active" href="#">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">A propos de nous</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero d-flex align-items-center text-white">
+      <div class="container text-center">
+        <h1 class="display-4 fw-bold">Bienvenue chez Le Délice</h1>
+        <p class="lead">Des plats faits avec amour et des ingrédients locaux</p>
+        <a href="#menu" class="btn btn-primary btn-lg">Voir le menu</a>
+      </div>
+    </header>
+
+    <main class="container my-5">
+      <!-- Menu Section -->
+      <section id="menu" class="mb-5">
+        <h2 class="mb-4">Notre Menu</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100">
+              <img src="https://source.unsplash.com/600x400/?dish,food" class="card-img-top" alt="Plat 1">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Risotto aux champignons</h5>
+                <p class="card-text">Crèmeux, parfumé et garni de parmesan râpé.</p>
+                <div class="mt-auto d-flex justify-content-between align-items-center">
+                  <span class="fw-bold">€14.50</span>
+                  <a href="#contact" class="btn btn-sm btn-outline-primary">Commander</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100">
+              <img src="https://source.unsplash.com/600x400/?salad,food" class="card-img-top" alt="Plat 2">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Salade Méditerranéenne</h5>
+                <p class="card-text">Tomates, feta, olives et vinaigrette maison.</p>
+                <div class="mt-auto d-flex justify-content-between align-items-center">
+                  <span class="fw-bold">€11.00</span>
+                  <a href="#contact" class="btn btn-sm btn-outline-primary">Commander</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100">
+              <img src="https://source.unsplash.com/600x400/?steak,food" class="card-img-top" alt="Plat 3">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Entrecôte grillée</h5>
+                <p class="card-text">Servie avec pommes de terre rôties et légumes de saison.</p>
+                <div class="mt-auto d-flex justify-content-between align-items-center">
+                  <span class="fw-bold">€19.00</span>
+                  <a href="#contact" class="btn btn-sm btn-outline-primary">Commander</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="mb-5">
+        <h2 class="mb-4">A propos de nous</h2>
+        <div class="row align-items-center">
+          <div class="col-md-6 mb-4 mb-md-0">
+            <img src="https://source.unsplash.com/800x600/?restaurant,kitchen" class="img-fluid rounded" alt="Cuisine">
+          </div>
+          <div class="col-md-6">
+            <p>Le Délice est un restaurant familial créé pour rassembler les convives autour de plats authentiques. Nous privilégions les produits locaux et saisonniers pour offrir une expérience culinaire unique et responsable.</p>
+            <p>Notre équipe met l'accent sur la qualité et le service afin que chaque visite soit mémorable.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="mb-5">
+        <h2 class="mb-4">Contactez-nous</h2>
+        <form>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="name" class="form-label">Nom</label>
+              <input type="text" id="name" class="form-control" placeholder="Votre nom">
+            </div>
+            <div class="col-md-6">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" id="email" class="form-control" placeholder="vous@exemple.com">
+            </div>
+            <div class="col-12">
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" rows="4" class="form-control" placeholder="Votre message..."></textarea>
+            </div>
+            <div class="col-12 text-end">
+              <button type="submit" class="btn btn-primary">Envoyer</button>
+            </div>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+      <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+        <small>© 2026 Le Délice. Tous droits réservés.</small>
+        <div class="mt-2 mt-md-0">
+          <a class="text-white me-3" href="#"><i class="bi bi-facebook"></i></a>
+          <a class="text-white me-3" href="#"><i class="bi bi-instagram"></i></a>
+          <a class="text-white" href="#"><i class="bi bi-twitter"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Voyage Plus - Landing</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="css/travel.css" rel="stylesheet">
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">Voyage Plus</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav2">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="nav2">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link active" href="#">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="#destinations">Destinations</a></li>
+            <li class="nav-item"><a class="nav-link" href="#tours">Circuits</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero-travel d-flex align-items-center text-white">
+      <div class="container text-center">
+        <h1 class="display-4 fw-bold">Explorez le monde avec Voyage Plus</h1>
+        <p class="lead">Des itinéraires sur-mesure pour des aventures inoubliables</p>
+        <a href="#destinations" class="btn btn-lg btn-outline-light">Découvrir nos destinations</a>
+      </div>
+    </header>
+
+    <main class="container my-5">
+      <!-- Destinations Grid -->
+      <section id="destinations" class="mb-5">
+        <h2 class="mb-4">Destinations populaires</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100">
+              <img src="https://source.unsplash.com/600x400/?paris" class="card-img-top" alt="Paris">
+              <div class="card-body">
+                <h5 class="card-title">Paris</h5>
+                <p class="card-text">La ville lumière, art, cuisine et culture.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100">
+              <img src="https://source.unsplash.com/600x400/?bali" class="card-img-top" alt="Bali">
+              <div class="card-body">
+                <h5 class="card-title">Bali</h5>
+                <p class="card-text">Plages paradisiaques et temples majestueux.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100">
+              <img src="https://source.unsplash.com/600x400/?mountains" class="card-img-top" alt="Montagnes">
+              <div class="card-body">
+                <h5 class="card-title">Les Alpes</h5>
+                <p class="card-text">Randonnées, ski et panoramas à couper le souffle.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tours (Accordion) -->
+      <section id="tours" class="mb-5">
+        <h2 class="mb-4">Nos circuits organisés</h2>
+        <div class="accordion" id="accordionTours">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                Circuit "Découverte de Paris"
+              </button>
+            </h2>
+            <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionTours">
+              <div class="accordion-body">
+                Visite guidée de 4 jours incluant musées, croisière sur la Seine et dégustations culinaires. <a href="#" class="link-primary">Voir les détails</a>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingTwo">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                Séjour Bien-être à Bali
+              </button>
+            </h2>
+            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionTours">
+              <div class="accordion-body">
+                7 jours de détente, spa, yoga et découverte culturelle. <a href="#" class="link-primary">Voir les détails</a>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingThree">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+                Aventure Alpine
+              </button>
+            </h2>
+            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionTours">
+              <div class="accordion-body">
+                Forfaits randonnée, ski et logement en refuges pittoresques. <a href="#" class="link-primary">Voir les détails</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Form -->
+      <section id="contact" class="mb-5">
+        <h2 class="mb-4">Contactez-nous</h2>
+        <form>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="name2" class="form-label">Nom</label>
+              <input type="text" id="name2" class="form-control" placeholder="Votre nom">
+            </div>
+            <div class="col-md-6">
+              <label for="email2" class="form-label">Email</label>
+              <input type="email" id="email2" class="form-control" placeholder="vous@exemple.com">
+            </div>
+            <div class="col-md-6">
+              <label for="destination" class="form-label">Destination d'intérêt</label>
+              <select id="destination" class="form-select">
+                <option>Paris</option>
+                <option>Bali</option>
+                <option>Alpes</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <label for="message2" class="form-label">Message</label>
+              <textarea id="message2" rows="4" class="form-control" placeholder="Parlez-nous de vos envies..."></textarea>
+            </div>
+            <div class="col-12 text-end">
+              <button class="btn btn-primary">Envoyer</button>
+            </div>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+      <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+        <small>© 2026 Voyage Plus. Tous droits réservés.</small>
+        <div class="mt-2 mt-md-0">
+          <a class="text-white me-3" href="#"><i class="bi bi-facebook"></i></a>
+          <a class="text-white me-3" href="#"><i class="bi bi-instagram"></i></a>
+          <a class="text-white" href="#"><i class="bi bi-twitter"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
